@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: web-content
+  namespace: gitops-lab
+data:
+  index.html: |
+    <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GitOps Lab</title><style>body{background:#101827;color:#e2e8f0;font:18px system-ui;margin:0}main{max-width:850px;margin:8vh auto;padding:28px}h1{font-size:clamp(36px,7vw,64px);margin:12px 0}small{color:#7dd3fc;letter-spacing:2px}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}article{background:#1e293b;border:1px solid #334155;border-radius:14px;padding:20px}strong{color:#86efac}p{line-height:1.6}footer{margin-top:32px;color:#94a3b8}</style></head><body><main><small>RAMU / DEVOPS PRACTICE</small><h1>GitOps Lab</h1><p>From Git commit to Kubernetes deployment. This page is served by Nginx and managed through Argo CD.</p><section><article><strong>Release v1</strong><p>Change this version in Git to practise synchronization.</p></article><article><strong>Kubernetes</strong><p>Namespace: gitops-lab<br>Service: gitops-web</p></article><article><strong>GitOps</strong><p>Git is the desired state. Argo CD reconciles the cluster.</p></article></section><footer>Lab configuration display — not live cluster telemetry.</footer></main></body></html>
